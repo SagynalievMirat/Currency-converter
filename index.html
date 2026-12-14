@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Конвертер валют</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1><span class="icon" aria-hidden="true">💱</span> Конвертер валют</h1>
+
+    <label for="amount">Сумма</label>
+    <div class="row">
+      <input type="number" id="amount" value="1" min="0" step="any">
+      <select id="from" aria-label="Из валюты"></select>
+    </div>
+
+    <button type="button" id="swap" class="swap" aria-label="Поменять валюты местами">↓↑</button>
+
+    <label for="converted">Результат</label>
+    <div class="row">
+      <input type="number" id="converted" step="any">
+      <select id="to" aria-label="В валюту"></select>
+    </div>
+
+    <div class="result" aria-live="polite">
+      <div class="result-value" id="resultValue">—</div>
+      <div class="result-sub" id="resultSub"></div>
+    </div>
+
+    <p class="rate" id="rate"></p>
+    <p class="updated" id="updated"></p>
+    <p class="error" id="error" hidden></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
